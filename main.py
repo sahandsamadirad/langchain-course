@@ -1,4 +1,4 @@
-from dottenv import load_dotenv # Load environment variables from .env file
+from dotenv import load_dotenv # Load environment variables from .env file
 import os 
 load_dotenv() # Load the .env file
 def main():
